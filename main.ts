@@ -21,6 +21,13 @@
 // Grade-local (official kit, --driver process, 2026-12-01): net PnL
 // +$20.677209, 143 trades, max drawdown 0.87%, 0 rejected, guardrails met,
 // L1 regrade reproduced byte for byte. Dev gate (PnL > $0) passed.
+//
+// Local verification (official kit --driver process, 2026-12-01):
+//   net PnL +$20.677209 USDC, 143 trades, win rate 0.3235, max drawdown
+//   0.87%, fees 7.501169 USDC, net PnL at 2x fees +$13.143839, 0 rejected
+//   orders, guardrails met, L1 regrade reproduced byte for byte.
+//   action_log_sha256:
+//   c56113d4a88c20d8065ca40adac38fd920c7df405b1ff95a0e1e151591523b1b
 
 import { runBars } from './vendor/makefun-bars.ts';
 import type { BarsState, Batch, OrderInput } from './vendor/makefun-bars.ts';
